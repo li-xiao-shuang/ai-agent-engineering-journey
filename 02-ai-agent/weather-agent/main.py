@@ -5,8 +5,8 @@ from tools import get_weather
 
 if __name__ == "__main__":
     llm_config = LlmConfig(
-        base_url="https://token-plan-cn.xiaomimimo.com/v1",
-        model_name="mimo-v2.6-pro"
+        base_url="https://api.deepseek.com",
+        model_name="deepseek-flash"
     )
     weather_tool = Tool(
         name="WeatherTool",
