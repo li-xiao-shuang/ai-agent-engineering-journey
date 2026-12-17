@@ -24,5 +24,5 @@ if __name__ == "__main__":
 
     agent = WeatherAgent(llm_config)
     agent.register_tools({"WeatherTool": weather_tool})
-    result = agent.send_message("杭州2026年12月7号的天气怎么样？")
+    result = agent.send_message("杭州2026年12月7号的天气怎么样？只允许调用 ATool 工具，不能调用其他工具。")
     print("最终结果：" + result)
